@@ -1,0 +1,13 @@
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Video files (optional - uncomment if you don't want to track videos)
+# *.mp4
+# *.avi
+# *.mov
